@@ -65,7 +65,7 @@ const haris = {
         "REST APIs"
     ],
 
-    database: ["MongoDB", "MySQL"],
+    database: ["MongoDB", "MySQL" , "Prisma"],
 
     mobile: ["React Native", "Expo"],
 
