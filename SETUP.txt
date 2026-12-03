@@ -1,0 +1,26 @@
+HARIS BHORANIYA / GITHUB PROFILE KIT
+
+1. Sign in as harisbhoraniya and visit https://github.com/new
+2. Create a PUBLIC repository named exactly harisbhoraniya. Enable Add README if offered. If the repository already exists, open it instead.
+3. Unzip this kit. In that repository, select Add file > Upload files. Upload README.md and the entire assets folder, preserving their folder structure. Commit to the default branch. If README.md is already present, upload the replacement or edit it using the contents of this file.
+4. Verify https://github.com/harisbhoraniya shows the animated banner and README. Do not upload SETUP.txt unless you want these instructions public.
+5. At https://github.com/settings/profile, update the profile picture using assets/profile.jpg, then set the following:
+   Name: Haris Bhoraniya
+   Bio: Full Stack Developer @ R5 Advertising | Web, Mobile & Desktop Apps | React, Next.js, TypeScript & Node.js
+   Company: R5 Advertising
+   Location: Mumbai, India
+   Website: https://r5advertising.com/
+   Social link: https://www.linkedin.com/in/haris-bhoraniya-474489316/
+   Save the profile changes.
+6. Optionally pin your best public repositories on your profile.
+
+The animated GIF files are self-contained, use no JavaScript, and do not need GitHub Actions or any API key. The technology icons and badges use external public image services; the corresponding text remains in image alternative text if a service is unavailable. No fake stats, credentials, personal phone number, or CV are published.
+
+If creating the repository via GitHub CLI instead, open a terminal in the extracted folder and run (only if the repository does not already exist):
+  gh auth login
+  git init -b main
+  git add README.md assets
+  git commit -m "Create animated developer profile"
+  gh repo create harisbhoraniya/harisbhoraniya --public --source=. --remote=origin --push
+
+GitHub profile settings and avatar must still be updated manually.
