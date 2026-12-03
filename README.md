@@ -36,7 +36,7 @@ I’m **Haris Bhoraniya**, a Full Stack Developer based in Mumbai, India. I buil
 **Mobile & desktop**
 
 <img src="https://skillicons.dev/icons?i=react,electron&amp;theme=dark" alt="React Native and Electron" />
-
+ 
 `React Native` · `Expo` · `Electron.js`
 
 **Developer tools**
