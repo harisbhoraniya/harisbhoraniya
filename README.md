@@ -41,7 +41,7 @@ I’m **Haris Bhoraniya**, a Full Stack Developer based in Mumbai, India. I buil
 
 **Developer tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,jenkins,figma,npm&amp;theme=dark&amp;perline=8" alt="Git, GitHub, VS Code, Postman, Docker, Jenkins, Figma, npm" />
+<img src="https://skillicons.dev/icons?i=git,antigravity,github,vscode,postman,docker,jenkins,figma,npm&amp;theme=dark&amp;perline=8" alt="Git, GitHub, VS Code, Postman, Docker, Jenkins, Figma, npm" />
 
 `Antigravity` · `Stitch`
 
